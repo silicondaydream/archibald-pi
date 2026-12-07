@@ -25,7 +25,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "pytest>=8",
-  "ruff>=0.6",
+  "ruff>=0.17.6",
   "mypy>=1.11",
   "types-PyYAML>=6.0.12.20261113",
   "pip-audit>=2.7",
